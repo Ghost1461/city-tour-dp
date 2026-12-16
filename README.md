@@ -128,14 +128,3 @@ city-tour-dp/
 └── README.md
 ```
 
-## Academic Context
-
-Individual university assignment by **Taha Buğra Küçükenez**.
-
-The original memoized bitmask design and attractiveness formula were retained.
-For this portfolio version, input loading was made portable, preferences are
-matched by landmark name, duplicate Hotel output and runtime units were fixed,
-and the recurrence now permits returning to Hotel after a feasible subset
-rather than forcing every landmark to be visited. No-tour handling, a bitmask
-size guard, fictional input files and independent small-graph tests were added.
-Original course handouts and IDE screenshots were excluded.
