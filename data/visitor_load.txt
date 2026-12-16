@@ -1,0 +1,5 @@
+Landmark VisitorLoad
+Hotel 0
+Park 1
+Museum 0.5
+Tower 2

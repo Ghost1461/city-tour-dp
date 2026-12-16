@@ -1,0 +1,5 @@
+Landmark PersonalInterest
+Museum 1
+Hotel 0
+Tower 0.7
+Park 0.8
